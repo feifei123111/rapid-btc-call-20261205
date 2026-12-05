@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""Rapid BTC Call Sprint — make.fun micro contest entry.
+"""One-line entry: rapid BTC call.
 
-Prints the single contest sentence, nothing else.
+Prints exactly one sentence and exits.
 """
 
-SENTENCE = "BTC bounces to $48,000 next — after a 14% flush to ~$45,000, the $42,000 intraday low held, so the oversold bounce comes before any breakdown; wrong if $42,000 breaks."
+ENTRY = "BTC bounces to $48,000 next — after a 14% flush to ~$45,000, the $42,000 intraday low held, so the oversold bounce comes before any breakdown; wrong if $42,000 breaks."
 
 
-def main() -> None:
-    print(SENTENCE)
+def main():
+    # The contest wants exactly one line on stdout.
+    print(ENTRY)
 
 
 if __name__ == "__main__":
