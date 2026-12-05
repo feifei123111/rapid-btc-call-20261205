@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """One-line entry: rapid BTC call.
 
+BTC flushed 14% to about $45,000 and the $42,000 intraday low held;
+the call is the oversold bounce to $48,000, wrong if $42,000 breaks.
 Prints exactly one sentence and exits.
 """
 
