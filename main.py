@@ -6,12 +6,21 @@ the call is the oversold bounce to $48,000, wrong if $42,000 breaks.
 Prints exactly one sentence and exits.
 """
 
-ENTRY = "BTC bounces to $48,000 next — after a 14% flush to ~$45,000, the $42,000 intraday low held, so the oversold bounce comes before any breakdown; wrong if $42,000 breaks."
+CALL = "BTC bounces to $48,000 next"
+DETAIL = (
+    "after a 14% flush to ~$45,000, the $42,000 intraday low held, "
+    "so the oversold bounce comes before any breakdown"
+)
+GUARD = "wrong if $42,000 breaks"
+
+
+def sentence() -> str:
+    return f"{CALL} — {DETAIL}; {GUARD}."
 
 
 def main():
     # The contest wants exactly one line on stdout.
-    print(ENTRY)
+    print(sentence())
 
 
 if __name__ == "__main__":
